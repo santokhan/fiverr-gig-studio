@@ -14,7 +14,13 @@ body {
   background-size: 26px 26px;
   mask-image: radial-gradient(ellipse at 70% 50%, #000 25%, transparent 75%);
 }
-.wrap { position: relative; display: flex; height: 100%; padding: 64px 60px; gap: 36px; align-items: center; }
+.wrap { position: relative; display: flex; height: 100%; padding: 128px 120px; gap: 36px; align-items: center; }
+/* The padding is 2x the original (64px 60px). Both columns are drawn at 89.3% so the
+   original layout fits inside it: (1280 - 2*120 - 36 gap) / (1280 - 2*60 - 36 gap) = .893.
+   The right column keeps its original height (769 - 2*64 = 641px) so the floating chips
+   stay where they were designed. */
+.wrap > .left, .wrap > .right { zoom: .893; }
+.wrap > .right { height: 641px; }
 .left { flex: 0 0 560px; }
 .right { flex: 1; position: relative; height: 100%; display: flex; align-items: center; justify-content: center; }
 
