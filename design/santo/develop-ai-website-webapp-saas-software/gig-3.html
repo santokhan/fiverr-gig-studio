@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --accent: #059669; --accent-dark: #047857; --accent-soft: #d1fae5; --accent-line: #a7f3d0; --hl: linear-gradient(90deg,#059669,#0ea5e9 70%); }
+  .dash { width: 590px; padding: 20px; }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .top .logo { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg,#059669,#0ea5e9); }
+  .top b { font-size: 17px; }
+  .top .plan { margin-left: auto; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 8px; background: #d1fae5; color: #065f46; }
+  .kpis { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 16px; }
+  .kpi { padding: 12px; border-radius: 12px; background: #f8fafc; border: 1px solid #eef0f4; }
+  .kpi small { font-size: 11px; letter-spacing: .08em; color: #64748b; font-weight: 700; }
+  .kpi b { display: block; font-size: 24px; margin-top: 3px; }
+  .kpi em { font-style: normal; font-size: 12px; font-weight: 800; color: #059669; }
+  .chart { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid #eef0f4; }
+  .chart small { font-size: 11px; letter-spacing: .08em; color: #64748b; font-weight: 700; }
+  .usage { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid #eef0f4; font-size: 13px; font-weight: 700; color: #334155; }
+  .usage .row { display: flex; justify-content: space-between; }
+  .meter { height: 9px; border-radius: 5px; background: #e2e8f0; margin-top: 8px; overflow: hidden; }
+  .meter i { display: block; height: 100%; width: 68%; background: linear-gradient(90deg,#059669,#0ea5e9); border-radius: 5px; }
+  .pricing { position: absolute; left: -24px; bottom: 120px; display: flex; gap: 10px; }
+  .p { width: 132px; padding: 12px 14px; font-size: 12px; color: #64748b; font-weight: 700; }
+  .p b { display: block; font-size: 22px; color: #0b1020; margin-top: 2px; }
+  .p b small { font-size: 12px; color: #64748b; }
+  .p.pro { background: #0b1020; color: #94a3b8; border-color: #0b1020; }
+  .p.pro b { color: #fff; }
+  .p .pop { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 5px; background: #059669; color: #fff; margin-left: 4px; }
+</style></head>
+<body>
+  <div class="blob" style="width:480px;height:480px;background:#6ee7b7;right:-100px;top:-180px;opacity:.5"></div>
+  <div class="blob" style="width:380px;height:380px;background:#7dd3fc;right:240px;bottom:-220px;opacity:.45"></div>
+  <div class="dots"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>AI SaaS Development</div>
+      <h1>Build &amp; Launch<br>Your <span class="hl">AI SaaS</span></h1>
+      <p class="sub">A complete AI SaaS product with sign-up, subscriptions, AI features and an admin dashboard.</p>
+      <div class="checks">
+        <div>User accounts</div><div>Stripe billing</div><div>AI credits &amp; limits</div><div>Admin panel</div>
+      </div>
+      <div class="badges">
+        <span class="badge">Next.js</span><span class="badge">Stripe</span><span class="badge">Supabase</span><span class="badge">OpenAI</span><span class="badge">Claude</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card dash" style="margin-top:-120px">
+        <div class="top"><span class="logo"></span><b>YourAI</b><span class="plan">PRO PLAN</span></div>
+        <div class="kpis">
+          <div class="kpi"><small>MRR</small><b>$8,920</b><em>▲ 31%</em></div>
+          <div class="kpi"><small>ACTIVE USERS</small><b>2,406</b><em>▲ 418</em></div>
+          <div class="kpi"><small>AI REQUESTS</small><b>184k</b><em>▲ 52%</em></div>
+        </div>
+        <div class="chart">
+          <small>SUBSCRIBERS</small>
+          <svg width="100%" height="90" viewBox="0 0 400 90" preserveAspectRatio="none">
+            <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10b981" stop-opacity=".35"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></linearGradient></defs>
+            <path d="M0 80 L40 76 L80 70 L120 72 L160 58 L200 52 L240 44 L280 40 L320 26 L360 18 L400 8 L400 90 L0 90Z" fill="url(#g)"/>
+            <path d="M0 80 L40 76 L80 70 L120 72 L160 58 L200 52 L240 44 L280 40 L320 26 L360 18 L400 8" fill="none" stroke="#059669" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="usage"><div class="row"><span>✨ AI credits used</span><span>6,800 / 10,000</span></div><div class="meter"><i></i></div></div>
+      </div>
+      <div class="pricing">
+        <div class="card p">Starter<b>$9<small>/mo</small></b></div>
+        <div class="card p pro">Pro<span class="pop">POPULAR</span><b>$29<small>/mo</small></b></div>
+        <div class="card p">Business<b>$99<small>/mo</small></b></div>
+      </div>
+      <div class="chip" style="right:-6px;bottom:60px;background:#059669">💳 Stripe subscriptions</div>
+    </div>
+  </div>
+</body></html>

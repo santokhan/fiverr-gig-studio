@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 0% 100%, #0b2547 0%, #060b16 55%, #03060c 100%); --accent: #38bdf8; --hl: linear-gradient(90deg,#7dd3fc,#38bdf8 40%,#a3e635); }
+  h1 { font-size: 66px; }
+  .app { width: 590px; display: flex; }
+  .files { width: 190px; padding: 16px 14px; border-right: 1px solid rgba(255,255,255,.08); display: flex; flex-direction: column; gap: 8px; }
+  .files h4 { font-size: 11px; letter-spacing: .12em; color: rgba(255,255,255,.5); font-weight: 700; margin-bottom: 4px; }
+  .f { display: flex; align-items: center; gap: 8px; padding: 8px 9px; border-radius: 8px; font-size: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); }
+  .f .t { font: 800 9px "Segoe UI", sans-serif; padding: 3px 5px; border-radius: 4px; color: #0b0b0f; }
+  .pdf { background: #f87171; } .docx { background: #60a5fa; } .xls { background: #4ade80; } .web { background: #facc15; }
+  .f .ck { margin-left: auto; color: #4ade80; font-weight: 800; }
+  .up { margin-top: 4px; padding: 10px; border-radius: 8px; border: 1px dashed rgba(56,189,248,.5); font-size: 12px; color: #7dd3fc; text-align: center; }
+  .chat { flex: 1; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .q { align-self: flex-end; font-size: 14px; padding: 10px 13px; border-radius: 12px; background: linear-gradient(135deg,#0284c7,#2563eb); max-width: 90%; }
+  .ans { font-size: 14px; line-height: 1.5; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
+  .ans small { display: block; font-size: 11px; letter-spacing: .08em; font-weight: 700; color: #7dd3fc; margin-bottom: 4px; }
+  .ans sup { font-size: 10px; padding: 1px 5px; border-radius: 4px; background: rgba(56,189,248,.25); color: #bae6fd; }
+  .cite { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  .cite span { font-size: 11px; padding: 3px 8px; border-radius: 6px; background: rgba(56,189,248,.14); color: #bae6fd; }
+  .ex { margin-top: 2px; padding: 12px 14px; border-radius: 12px; background: rgba(163,230,53,.07); border: 1px solid rgba(163,230,53,.35); font: 12.5px/1.6 Consolas, "Cascadia Code", monospace; }
+  .ex small { display: block; font: 700 11px "Segoe UI", sans-serif; letter-spacing: .08em; color: #bef264; margin-bottom: 4px; }
+  .ex .k { color: #7dd3fc; } .ex .v { color: #fde68a; }
+</style></head>
+<body>
+  <div class="glow" style="width:520px;height:520px;background:#1d4ed8;left:-180px;bottom:-200px;opacity:.45"></div>
+  <div class="glow" style="width:380px;height:380px;background:#65a30d;right:-100px;top:-160px;opacity:.25"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Document AI</div>
+      <h1>Chat With Your<br><span class="hl">Documents</span></h1>
+      <p class="sub">An AI assistant that reads your PDFs, contracts and knowledge base and answers with sources.</p>
+      <div class="checks">
+        <div>RAG with citations</div><div>PDF &amp; data extraction</div><div>Summaries &amp; reports</div><div>Private &amp; secure</div>
+      </div>
+      <div class="badges">
+        <span class="badge">OpenAI</span><span class="badge">Claude</span><span class="badge">LangChain</span><span class="badge">LlamaIndex</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card app">
+        <div class="files">
+          <h4>KNOWLEDGE BASE</h4>
+          <div class="f"><span class="t pdf">PDF</span>contract-2026<span class="ck">✓</span></div>
+          <div class="f"><span class="t docx">DOC</span>hr-handbook<span class="ck">✓</span></div>
+          <div class="f"><span class="t xls">XLS</span>invoices-q3<span class="ck">✓</span></div>
+          <div class="f"><span class="t web">WEB</span>help-center<span class="ck">✓</span></div>
+          <div class="up">＋ Drop files here</div>
+        </div>
+        <div class="chat">
+          <div class="q">When does the supplier contract renew, and what's the notice period?</div>
+          <div class="ans">
+            <small>✨ AI ANSWER</small>
+            It renews automatically on <b>March 1, 2027</b><sup>1</sup>. You must give <b>60 days' written notice</b> to cancel<sup>2</sup>.
+            <div class="cite"><span>📄 contract-2026 · p.4</span><span>📄 contract-2026 · p.11</span></div>
+          </div>
+          <div class="ex">
+            <small>EXTRACTED DATA</small>
+            <span class="k">renewal_date</span>: <span class="v">"2027-03-01"</span><br>
+            <span class="k">notice_days</span>: <span class="v">60</span><br>
+            <span class="k">auto_renew</span>: <span class="v">true</span>
+          </div>
+        </div>
+      </div>
+      <div class="chip" style="left:-14px;bottom:150px;background:#fff;color:#075985">🔍 Answers with sources</div>
+    </div>
+  </div>
+</body></html>

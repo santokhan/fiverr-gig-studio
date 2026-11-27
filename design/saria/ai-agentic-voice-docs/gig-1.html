@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 0% 0%, #2a0f3f 0%, #0c0815 55%, #06040b 100%); --accent: #e879f9; --hl: linear-gradient(90deg,#f0abfc,#c084fc 40%,#22d3ee); }
+  h1 { font-size: 66px; }
+  .agent { width: 540px; }
+  .head { display: flex; align-items: center; gap: 10px; padding: 16px 20px; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .head .av { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg,#d946ef,#22d3ee); display: grid; place-items: center; font-size: 18px; }
+  .head b { font-size: 16px; } .head small { display: block; font-size: 12px; color: rgba(255,255,255,.55); }
+  .live { margin-left: 14px; font-size: 12px; font-weight: 700; color: #4ade80; padding: 4px 10px; border-radius: 999px; background: rgba(74,222,128,.12); }
+  .task { margin: 16px 20px 6px; padding: 12px 14px; border-radius: 12px; background: linear-gradient(135deg,rgba(217,70,239,.25),rgba(34,211,238,.15)); font-size: 15px; line-height: 1.45; }
+  .task small { display: block; font-size: 11px; letter-spacing: .1em; font-weight: 700; color: #f0abfc; margin-bottom: 3px; }
+  .steps { padding: 10px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
+  .st { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); font-size: 14px; }
+  .st .ic { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; font-size: 15px; background: rgba(255,255,255,.08); }
+  .st code { font: 13px Consolas, "Cascadia Code", monospace; color: #a5f3fc; }
+  .st .r { margin-left: auto; font-size: 12px; font-weight: 700; }
+  .ok { color: #4ade80; } .run { color: #facc15; }
+  .st.now { border-color: rgba(250,204,21,.45); background: rgba(250,204,21,.06); }
+  .voice { position: absolute; left: -20px; bottom: 26px; width: 300px; padding: 14px 16px; }
+  .voice .t { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #f0abfc; }
+  .voice .t .mic { width: 26px; height: 26px; border-radius: 50%; background: #d946ef; display: grid; place-items: center; font-size: 13px; }
+  .wave { display: flex; align-items: center; gap: 4px; height: 44px; margin: 8px 0 6px; }
+  .wave i { display: block; width: 5px; border-radius: 3px; background: linear-gradient(#f0abfc,#22d3ee); }
+  .voice p { font-size: 13px; line-height: 1.4; color: rgba(255,255,255,.75); }
+  .doc { position: absolute; right: -6px; top: 26px; width: 170px; padding: 12px 14px; transform: rotate(4deg); }
+  .doc .n { font-size: 13px; font-weight: 700; } .doc .n span { color: #f87171; }
+  .doc .ln { height: 6px; border-radius: 3px; background: rgba(255,255,255,.15); margin-top: 7px; }
+  .doc .hl2 { background: rgba(250,204,21,.6); }
+</style></head>
+<body>
+  <div class="glow" style="width:540px;height:540px;background:#a21caf;left:-180px;top:-200px;opacity:.45"></div>
+  <div class="glow" style="width:440px;height:440px;background:#0891b2;right:-120px;bottom:-200px;opacity:.35"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Agentic AI</div>
+      <h1>Custom AI Agents<br><span class="hl">Voice &amp; Docs</span></h1>
+      <p class="sub">AI agents that talk to your customers, read your documents and take real actions in your tools.</p>
+      <div class="checks">
+        <div>Voice AI agents</div><div>Chat with your docs</div><div>Tool &amp; API actions</div><div>CRM &amp; calendar sync</div>
+      </div>
+      <div class="badges">
+        <span class="badge">OpenAI</span><span class="badge">Claude</span><span class="badge">LangGraph</span><span class="badge">MCP</span><span class="badge">Twilio</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card agent" style="margin-top:-110px">
+        <div class="head"><span class="av">🤖</span><div><b>Support Agent</b><small>voice · docs · tools</small></div><span class="live">● LIVE</span></div>
+        <div class="task"><small>CALLER REQUEST</small>“Can I return my order and book a pickup for Friday?”</div>
+        <div class="steps">
+          <div class="st"><span class="ic">🎙️</span>Transcribe call <code>speech_to_text</code><span class="r ok">✓ 0.4s</span></div>
+          <div class="st"><span class="ic">📄</span>Search policy <code>search_docs("returns")</code><span class="r ok">✓ found</span></div>
+          <div class="st"><span class="ic">🛒</span>Check order <code>get_order(#4821)</code><span class="r ok">✓ eligible</span></div>
+          <div class="st now"><span class="ic">📅</span>Book pickup <code>calendar.create()</code><span class="r run">● running</span></div>
+        </div>
+      </div>
+      <div class="card doc">
+        <div class="n"><span>PDF</span> return-policy.pdf</div>
+        <div class="ln" style="width:90%"></div><div class="ln hl2" style="width:75%"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:60%"></div>
+      </div>
+      <div class="card voice">
+        <div class="t"><span class="mic">🎤</span>AI VOICE REPLY</div>
+        <div class="wave">
+          <i style="height:12px"></i><i style="height:26px"></i><i style="height:38px"></i><i style="height:20px"></i><i style="height:32px"></i><i style="height:44px"></i><i style="height:28px"></i><i style="height:16px"></i><i style="height:34px"></i><i style="height:40px"></i><i style="height:22px"></i><i style="height:30px"></i><i style="height:14px"></i><i style="height:26px"></i><i style="height:36px"></i><i style="height:18px"></i><i style="height:28px"></i><i style="height:10px"></i><i style="height:22px"></i><i style="height:32px"></i><i style="height:14px"></i><i style="height:24px"></i><i style="height:8px"></i>
+        </div>
+        <p>“Yes! Your order qualifies. Pickup is booked for Friday, 10 AM.”</p>
+      </div>
+    </div>
+  </div>
+</body></html>

@@ -1,0 +1,90 @@
+/* Reusable pieces: buttons, the size picker, the status bar, gig panels and image cards. */
+
+/* ---------- Buttons ---------- */
+
+button {
+  font: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--text);
+}
+button:hover { border-color: #cbd5e1; }
+button.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+button.primary:hover { background: var(--primary-dark); }
+button.ghost { background: transparent; }
+button:disabled { opacity: .55; cursor: progress; }
+
+/* ---------- Size picker ---------- */
+
+.scale-picker { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+
+select {
+  font: inherit;
+  font-size: 14px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--text);
+}
+
+/* ---------- Status bar ---------- */
+
+.status { margin: 16px 32px 0; padding: 10px 14px; border-radius: 10px; font-size: 14px; background: #eef2ff; color: #3730a3; }
+.status.ok { background: #dcfce7; color: #166534; }
+.status.err { background: #fee2e2; color: #991b1b; }
+
+/* ---------- Gig panel (one gig folder) ---------- */
+
+.gig { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 16px; }
+.gig-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+.gig-head h3 { margin: 0; font-size: 17px; }
+.gig-head .path { font: 12px Consolas, monospace; color: var(--muted); }
+
+/* ---------- Image cards ---------- */
+
+.image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+
+.image-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fafbfc;
+  display: flex;
+  flex-direction: column;
+}
+
+.thumb {
+  aspect-ratio: 1280 / 769;
+  background: #e2e8f0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  position: relative;
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Overlay while the server renders this image */
+.thumb.busy::after {
+  content: "Rendering…";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(15, 23, 42, .55);
+  color: #fff;
+  font-weight: 700;
+}
+
+.meta { padding: 10px 12px; display: flex; align-items: center; gap: 10px; }
+.meta .details { flex: 1; min-width: 0; }
+.meta .name { font-weight: 700; font-size: 14px; }
+.meta .info { font-size: 12px; color: var(--muted); }
+.meta a { font-size: 12px; color: var(--primary); text-decoration: none; margin-right: 8px; }
+.meta a:hover { text-decoration: underline; }

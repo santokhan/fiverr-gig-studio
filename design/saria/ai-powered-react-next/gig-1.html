@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 0% 0%, #1b1240 0%, #0b0a1a 55%, #07060f 100%); --accent: #a78bfa; --hl: linear-gradient(90deg,#c4b5fd,#60a5fa 60%,#22d3ee); }
+  .chat { width: 520px; }
+  .msgs { padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .m { font-size: 17px; line-height: 1.45; padding: 13px 16px; border-radius: 14px; max-width: 86%; }
+  .u { align-self: flex-end; background: linear-gradient(135deg,#7c3aed,#4f46e5); }
+  .a { align-self: flex-start; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); }
+  .who { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #c4b5fd; margin-bottom: 6px; letter-spacing: .05em; }
+  .av { width: 20px; height: 20px; border-radius: 6px; background: linear-gradient(135deg,#a78bfa,#22d3ee); }
+  .src { margin-top: 10px; display: flex; gap: 6px; }
+  .src span { font-size: 12px; padding: 3px 9px; border-radius: 6px; background: rgba(34,211,238,.15); color: #67e8f9; }
+  .cursor { display: inline-block; width: 9px; height: 18px; background: #c4b5fd; vertical-align: -3px; margin-left: 3px; }
+  .input { margin: 0 22px 22px; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); font-size: 15px; color: rgba(255,255,255,.45); }
+  .send { margin-left: auto; width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg,#7c3aed,#06b6d4); display: grid; place-items: center; font-size: 18px; color: #fff; }
+  .react { position: absolute; top: 40px; right: 10px; opacity: .9; }
+</style></head>
+<body>
+  <div class="glow" style="width:520px;height:520px;background:#7c3aed;left:-160px;top:-180px"></div>
+  <div class="glow" style="width:480px;height:480px;background:#0891b2;right:-120px;bottom:-200px;opacity:.4"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>React Development</div>
+      <h1>AI-Powered<br><span class="hl">React Apps</span></h1>
+      <p class="sub">Chatbots, RAG over your documents, content generators and smart dashboards, built for production.</p>
+      <div class="badges">
+        <span class="badge">React</span><span class="badge">TypeScript</span><span class="badge">OpenAI</span><span class="badge">Claude</span><span class="badge">RAG</span>
+      </div>
+    </div>
+    <div class="right">
+      <svg class="react" width="130" height="130" viewBox="-12 -12 24 24" fill="none" stroke="#61dafb" stroke-width="1"><circle r="2" fill="#61dafb" stroke="none"/><ellipse rx="11" ry="4.2"/><ellipse rx="11" ry="4.2" transform="rotate(60)"/><ellipse rx="11" ry="4.2" transform="rotate(120)"/></svg>
+      <div class="card chat">
+        <div class="bar"><i></i><i></i><i></i><span class="url">app.yourproduct.com/assistant</span></div>
+        <div class="msgs">
+          <div class="m u">Summarize our Q3 sales report and flag any risks.</div>
+          <div class="m a">
+            <div class="who"><span class="av"></span>AI ASSISTANT</div>
+            Revenue grew <b>18%</b> quarter-on-quarter. Two risks stand out: rising churn in the SMB segment and a supplier delay affecting October<span class="cursor"></span>
+            <div class="src"><span>📄 q3-report.pdf</span><span>📊 sales.csv</span></div>
+          </div>
+        </div>
+        <div class="input">Ask anything about your data…<span class="send">↑</span></div>
+      </div>
+      <div class="chip" style="left:0;bottom:90px;background:#fff;color:#4c1d95">⚡ Streaming responses</div>
+      <div class="chip" style="left:20px;top:60px;background:linear-gradient(135deg,#22d3ee,#6366f1)">🔒 Secure API keys</div>
+    </div>
+  </div>
+</body></html>

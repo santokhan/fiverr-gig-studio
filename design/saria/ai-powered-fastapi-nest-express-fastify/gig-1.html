@@ -1,0 +1,53 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 0% 0%, #06302c 0%, #061412 55%, #030908 100%); --accent: #2dd4bf; --hl: linear-gradient(90deg,#5eead4,#009688 50%,#facc15); }
+  h1 { font-size: 66px; }
+  .code { width: 540px; }
+  .file { font-size: 13px; color: rgba(255,255,255,.6); margin-left: 14px; }
+  pre { padding: 18px 22px; font: 15px/1.65 Consolas, "Cascadia Code", monospace; color: #e5e7eb; }
+  .k { color: #c084fc; } .f { color: #5eead4; } .s { color: #fde68a; } .c { color: rgba(255,255,255,.4); } .d { color: #f472b6; } .t { color: #93c5fd; }
+  .resp { position: absolute; left: -10px; bottom: 34px; width: 360px; padding: 16px 18px; font: 14px/1.6 Consolas, "Cascadia Code", monospace; background: #0b0b0f; }
+  .resp .h { color: #4ade80; font-weight: 700; } .resp .g { color: rgba(255,255,255,.5); } .resp .w { color: #e5e7eb; }
+  .cursor { display: inline-block; width: 8px; height: 15px; background: #5eead4; vertical-align: -2px; }
+  .logo { position: absolute; top: 34px; right: 6px; width: 96px; height: 96px; border-radius: 50%; background: #009688; display: grid; place-items: center; box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+</style></head>
+<body>
+  <div class="glow" style="width:520px;height:520px;background:#0d9488;left:-160px;top:-180px;opacity:.45"></div>
+  <div class="glow" style="width:420px;height:420px;background:#ca8a04;right:-120px;bottom:-200px;opacity:.25"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Python API Development</div>
+      <h1>AI-Powered<br><span class="hl">FastAPI Backends</span></h1>
+      <p class="sub">Fast, async REST APIs with OpenAI or Claude, RAG and streaming, ready for production.</p>
+      <div class="checks">
+        <div>LLM &amp; RAG endpoints</div><div>Streaming (SSE)</div><div>JWT auth</div><div>Docker deploy</div>
+      </div>
+      <div class="badges">
+        <span class="badge">FastAPI</span><span class="badge">Python</span><span class="badge">OpenAI</span><span class="badge">Claude</span><span class="badge">PostgreSQL</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="logo"><svg width="56" height="56" viewBox="0 0 24 24"><path d="M13.5 2 5 13.5h6L9.5 22 19 9.5h-6.2z" fill="#fff"/></svg></div>
+      <div class="card code" style="margin-top:-120px">
+        <div class="bar"><i></i><i></i><i></i><span class="file">app/routes/chat.py</span></div>
+<pre><span class="d">@router.post</span>(<span class="s">"/v1/chat"</span>)
+<span class="k">async def</span> <span class="f">chat</span>(req: <span class="t">ChatRequest</span>, user=<span class="f">Depends</span>(auth)):
+    docs = <span class="k">await</span> vector_db.<span class="f">search</span>(req.question)
+    stream = llm.<span class="f">stream</span>(
+        model=<span class="s">"claude-sonnet"</span>,
+        context=docs,
+        prompt=req.question,
+    )
+    <span class="k">return</span> <span class="t">StreamingResponse</span>(stream)</pre>
+      </div>
+      <div class="card resp">
+        <div><span class="h">POST</span> /v1/chat <span class="h">200 OK</span> <span class="g">· 38ms</span></div>
+        <div class="w">data: {"token": "Your refund policy</div>
+        <div class="w">allows returns within 30 days<span class="cursor"></span></div>
+      </div>
+      <div class="chip" style="right:0;bottom:60px;background:#fff;color:#065f46">⚡ Async &amp; streaming</div>
+    </div>
+  </div>
+</body></html>

@@ -1,0 +1,54 @@
+/* Santo gig image style: light, clean, bold. 1280x769 */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 769px; overflow: hidden; }
+body {
+  font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+  color: #0f172a;
+  position: relative;
+  background: #f6f7fb;
+}
+.blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .55; }
+.dots {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(15,23,42,.13) 1.2px, transparent 1.2px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse at 70% 50%, #000 25%, transparent 75%);
+}
+.wrap { position: relative; display: flex; height: 100%; padding: 64px 60px; gap: 36px; align-items: center; }
+.left { flex: 0 0 560px; }
+.right { flex: 1; position: relative; height: 100%; display: flex; align-items: center; justify-content: center; }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 17px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent-dark); padding: 8px 16px; border-radius: 999px;
+  background: var(--accent-soft); border: 1px solid var(--accent-line);
+}
+.eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+h1 { font-size: 70px; line-height: 1.03; font-weight: 900; letter-spacing: -.03em; margin: 24px 0 20px; color: #0b1020; }
+h1 .hl { background: var(--hl); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sub { font-size: 24px; line-height: 1.42; color: #475569; max-width: 520px; }
+.checks { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; font-size: 20px; font-weight: 600; color: #1e293b; }
+.checks div { display: flex; align-items: center; gap: 10px; }
+.checks div::before {
+  content: "✓"; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px;
+  background: var(--accent); color: #fff; font-size: 14px; font-weight: 900; flex: none;
+}
+.badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.badge {
+  font-size: 17px; font-weight: 700; padding: 8px 15px; border-radius: 10px;
+  background: #fff; border: 1px solid #e2e8f0; color: #334155; box-shadow: 0 2px 6px rgba(15,23,42,.05);
+}
+
+.card {
+  background: #fff; border: 1px solid #e5e7eb; border-radius: 18px;
+  box-shadow: 0 30px 70px rgba(15,23,42,.14), 0 4px 14px rgba(15,23,42,.06);
+}
+.bar { display: flex; gap: 8px; padding: 13px 16px; border-bottom: 1px solid #eef0f4; align-items: center; }
+.bar i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+.bar i:nth-child(1) { background: #ff5f57; } .bar i:nth-child(2) { background: #febc2e; } .bar i:nth-child(3) { background: #28c840; }
+.bar .url { margin-left: 14px; flex: 1; font-size: 14px; color: #64748b; background: #f1f5f9; border-radius: 7px; padding: 5px 12px; }
+.chip {
+  position: absolute; font-size: 17px; font-weight: 800; padding: 12px 18px; border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(15,23,42,.2); color: #fff; background: #0b1020;
+}

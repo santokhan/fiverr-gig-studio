@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 100% 0%, #3a0c1a 0%, #0d0709 55%, #050304 100%); --accent: #f43f5e; --hl: linear-gradient(90deg,#fb7185,#e0234e 50%,#facc15); }
+  h1 { font-size: 64px; }
+  .docs { width: 560px; }
+  .head { padding: 18px 22px 8px; display: flex; align-items: center; gap: 10px; }
+  .head b { font-size: 20px; } .head .v { font-size: 12px; padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.1); color: rgba(255,255,255,.7); }
+  .head .oa { margin-left: auto; font-size: 12px; color: #86efac; font-weight: 700; }
+  .eps { padding: 10px 22px 22px; display: flex; flex-direction: column; gap: 10px; }
+  .ep { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 10px; font: 15px Consolas, "Cascadia Code", monospace; border: 1px solid; }
+  .ep .m { font: 800 12px "Segoe UI", sans-serif; width: 58px; text-align: center; padding: 5px 0; border-radius: 6px; color: #0b0b0f; }
+  .ep .n { margin-left: auto; font: 13px "Segoe UI", sans-serif; color: rgba(255,255,255,.55); }
+  .post { background: rgba(74,222,128,.07); border-color: rgba(74,222,128,.35); } .post .m { background: #4ade80; }
+  .get { background: rgba(96,165,250,.07); border-color: rgba(96,165,250,.35); } .get .m { background: #60a5fa; }
+  .del { background: rgba(248,113,113,.07); border-color: rgba(248,113,113,.35); } .del .m { background: #f87171; }
+  .ai { background: rgba(250,204,21,.07); border-color: rgba(250,204,21,.45); } .ai .m { background: #facc15; }
+  .term { position: absolute; left: -10px; bottom: 40px; width: 340px; padding: 16px 18px; font: 15px/1.7 Consolas, "Cascadia Code", monospace; background: #0b0b0f; }
+  .term .p { color: #fb7185; } .term .ok { color: #4ade80; } .term .d { color: rgba(255,255,255,.5); }
+  .stack { position: absolute; bottom: 70px; right: 0; display: flex; gap: 8px; z-index: 2; }
+  .stack span { font-size: 15px; font-weight: 800; padding: 9px 14px; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+</style></head>
+<body>
+  <div class="glow" style="width:540px;height:540px;background:#be123c;right:-140px;top:-220px;opacity:.42"></div>
+  <div class="glow" style="width:420px;height:420px;background:#a16207;left:-180px;bottom:-220px;opacity:.25"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Node.js API Development</div>
+      <h1>AI-Powered<br><span class="hl">Node.js APIs</span></h1>
+      <p class="sub">Scalable REST and GraphQL backends with NestJS, Express or Fastify, with AI built in.</p>
+      <div class="checks">
+        <div>AI &amp; LLM endpoints</div><div>Swagger docs</div><div>Auth &amp; roles</div><div>Tests &amp; Docker</div>
+      </div>
+      <div class="badges">
+        <span class="badge">NestJS</span><span class="badge">Express</span><span class="badge">Fastify</span><span class="badge">TypeScript</span><span class="badge">OpenAI</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="stack">
+        <span style="background:#e0234e">NestJS</span><span style="background:#fff;color:#111">Express</span><span style="background:#111;border:1px solid rgba(255,255,255,.25)">Fastify</span>
+      </div>
+      <div class="card docs" style="margin-top:-120px">
+        <div class="bar"><i></i><i></i><i></i><span class="url">api.yourproduct.com/docs</span></div>
+        <div class="head"><b>Your API</b><span class="v">v1.0</span><span class="oa">● OpenAPI 3</span></div>
+        <div class="eps">
+          <div class="ep ai"><span class="m">POST</span>/ai/generate<span class="n">✨ AI content</span></div>
+          <div class="ep ai"><span class="m">POST</span>/ai/chat<span class="n">✨ RAG chat</span></div>
+          <div class="ep post"><span class="m">POST</span>/auth/login<span class="n">JWT</span></div>
+          <div class="ep get"><span class="m">GET</span>/users/:id<span class="n">Users</span></div>
+          <div class="ep del"><span class="m">DELETE</span>/orders/:id<span class="n">Orders</span></div>
+        </div>
+      </div>
+      <div class="card term">
+        <div><span class="p">$</span> npm run test</div>
+        <div class="ok">✓ 48 passed · 0 failed</div>
+        <div class="d">coverage 92% · lint clean</div>
+        <div><span class="p">$</span> docker compose up <span class="ok">✓</span></div>
+      </div>
+    </div>
+  </div>
+</body></html>

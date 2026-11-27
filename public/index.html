@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gig Image Generator</title>
+  <link rel="icon" href="data:,">  <!-- no favicon file; stops the browser requesting /favicon.ico -->
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Gig Image Generator</h1>
+      <p class="muted">Edit a <code>gig-N.html</code> design in <code>design/</code>, then press Generate. PNGs are saved to <code>export/</code>.</p>
+    </div>
+    <div class="toolbar">
+      <label class="scale-picker">Size
+        <select id="scale">
+          <option value="1">1× · 1280×769 → gig-N.png</option>
+          <option value="2">2× · 2560×1538 → gig-N@2x.png</option>
+        </select>
+      </label>
+      <button id="refresh" class="ghost">Refresh</button>
+      <button id="generate-all" class="primary">Generate all</button>
+    </div>
+  </header>
+
+  <div id="status" class="status" hidden></div>
+
+  <main id="gigs">
+    <p class="muted">Loading…</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --accent: #2563eb; --accent-dark: #1d4ed8; --accent-soft: #dbeafe; --accent-line: #bfdbfe; --hl: linear-gradient(90deg,#2563eb,#06b6d4 70%); }
+  h1 { font-size: 66px; }
+  .app { width: 600px; display: flex; overflow: hidden; }
+  .side { width: 140px; padding: 16px 12px; background: #0b1020; color: #94a3b8; font-size: 13px; display: flex; flex-direction: column; gap: 10px; }
+  .side .brand { display: flex; align-items: center; gap: 8px; color: #fff; font-weight: 800; font-size: 14px; margin-bottom: 8px; }
+  .side .brand i { width: 22px; height: 22px; border-radius: 7px; background: linear-gradient(135deg,#2563eb,#06b6d4); display: block; }
+  .side .on { color: #fff; background: rgba(37,99,235,.35); border-radius: 7px; padding: 6px 8px; margin: 0 -6px; }
+  .main { flex: 1; padding: 18px; }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .top b { font-size: 17px; }
+  .top .run { font-size: 12px; font-weight: 800; padding: 6px 11px; border-radius: 8px; background: #2563eb; color: #fff; }
+  .flow { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+  .step { flex: 1; padding: 10px; border-radius: 12px; border: 1px solid #e5e7eb; background: #f8fafc; text-align: center; font-size: 12px; font-weight: 700; color: #334155; }
+  .step span { display: block; font-size: 20px; margin-bottom: 3px; }
+  .step.ai { border-color: #93c5fd; background: #eff6ff; color: #1d4ed8; }
+  .arr { color: #94a3b8; font-weight: 900; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 13px; }
+  th { text-align: left; font-size: 11px; letter-spacing: .06em; color: #64748b; font-weight: 700; padding: 7px 8px; border-bottom: 1px solid #e5e7eb; }
+  td { padding: 9px 8px; border-bottom: 1px solid #f1f5f9; color: #1e293b; }
+  .tag { font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 6px; }
+  .ok { background: #dcfce7; color: #166534; } .rev { background: #fef3c7; color: #92400e; }
+  .conf { font-weight: 800; color: #2563eb; }
+  .stat { position: absolute; left: -16px; bottom: 50px; width: 250px; padding: 16px 18px; }
+  .stat small { font-size: 11px; letter-spacing: .08em; color: #64748b; font-weight: 700; }
+  .stat b { display: block; font-size: 30px; margin-top: 2px; }
+  .stat em { font-style: normal; font-size: 13px; font-weight: 800; color: #16a34a; }
+</style></head>
+<body>
+  <div class="blob" style="width:480px;height:480px;background:#93c5fd;right:-100px;top:-180px"></div>
+  <div class="blob" style="width:360px;height:360px;background:#67e8f9;right:260px;bottom:-200px;opacity:.45"></div>
+  <div class="dots"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Custom AI Software</div>
+      <h1>AI Web Apps<br>That <span class="hl">Do the Work</span></h1>
+      <p class="sub">Custom AI tools that automate your manual tasks: data entry, documents, reports and support.</p>
+      <div class="checks">
+        <div>Process automation</div><div>Document AI</div><div>Dashboards</div><div>API integrations</div>
+      </div>
+      <div class="badges">
+        <span class="badge">React</span><span class="badge">Python</span><span class="badge">Node.js</span><span class="badge">OpenAI</span><span class="badge">Claude</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card app" style="margin-top:-80px">
+        <div class="side">
+          <div class="brand"><i></i>OpsAI</div>
+          <div class="on">Invoices</div><div>Contracts</div><div>Reports</div><div>Team</div><div>Settings</div>
+        </div>
+        <div class="main">
+          <div class="top"><b>Invoice Processing</b><span class="run">▶ Run AI</span></div>
+          <div class="flow">
+            <div class="step"><span>📥</span>Upload</div><span class="arr">→</span>
+            <div class="step ai"><span>🧠</span>AI extract</div><span class="arr">→</span>
+            <div class="step"><span>✅</span>Approve</div><span class="arr">→</span>
+            <div class="step"><span>📊</span>Export</div>
+          </div>
+          <table>
+            <tr><th>VENDOR</th><th>AMOUNT</th><th>AI CONFIDENCE</th><th>STATUS</th></tr>
+            <tr><td>Acme Supplies</td><td>$4,280</td><td class="conf">99%</td><td><span class="tag ok">Approved</span></td></tr>
+            <tr><td>Nordic Freight</td><td>$1,915</td><td class="conf">98%</td><td><span class="tag ok">Approved</span></td></tr>
+            <tr><td>Bright Media</td><td>$760</td><td class="conf">87%</td><td><span class="tag rev">Review</span></td></tr>
+            <tr><td>CloudHost Inc.</td><td>$329</td><td class="conf">99%</td><td><span class="tag ok">Approved</span></td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="card stat"><small>TIME SAVED / MONTH</small><b>120 hrs</b><em>▲ 85% less manual work</em></div>
+      <div class="chip" style="right:-6px;top:70px;background:#2563eb">⚙️ Built for your workflow</div>
+    </div>
+  </div>
+</body></html>

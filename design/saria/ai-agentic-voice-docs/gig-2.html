@@ -1,0 +1,56 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 100% 0%, #3b1a08 0%, #0f0906 55%, #070504 100%); --accent: #fb923c; --hl: linear-gradient(90deg,#fdba74,#fb923c 40%,#f43f5e); }
+  h1 { font-size: 68px; }
+  .call { width: 500px; padding: 26px; text-align: center; }
+  .call .who { font-size: 13px; letter-spacing: .12em; font-weight: 700; color: rgba(255,255,255,.55); }
+  .call .name { font-size: 24px; font-weight: 800; margin-top: 6px; }
+  .call .time { font-size: 14px; color: #4ade80; font-weight: 700; margin-top: 4px; }
+  .orb { width: 150px; height: 150px; border-radius: 50%; margin: 22px auto 18px; background: radial-gradient(circle at 35% 30%, #fed7aa, #fb923c 40%, #e11d48 80%); box-shadow: 0 0 0 14px rgba(251,146,60,.12), 0 0 0 30px rgba(251,146,60,.06), 0 0 70px rgba(251,146,60,.55); display: grid; place-items: center; font-size: 54px; }
+  .wave { display: flex; align-items: center; justify-content: center; gap: 4px; height: 46px; }
+  .wave i { display: block; width: 5px; border-radius: 3px; background: linear-gradient(#fdba74,#f43f5e); }
+  .tx { margin-top: 18px; text-align: left; display: flex; flex-direction: column; gap: 10px; }
+  .b { font-size: 15px; line-height: 1.4; padding: 10px 14px; border-radius: 12px; max-width: 88%; }
+  .c { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); align-self: flex-start; }
+  .a { background: linear-gradient(135deg,#ea580c,#e11d48); align-self: flex-end; }
+  .b small { display: block; font-size: 10px; letter-spacing: .1em; font-weight: 700; opacity: .7; margin-bottom: 2px; }
+  .btns { display: flex; justify-content: center; gap: 16px; margin-top: 18px; }
+  .btns span { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; background: rgba(255,255,255,.08); }
+  .btns .end { background: #ef4444; }
+</style></head>
+<body>
+  <div class="glow" style="width:540px;height:540px;background:#ea580c;right:-160px;top:-220px;opacity:.4"></div>
+  <div class="glow" style="width:420px;height:420px;background:#be123c;left:-180px;bottom:-220px;opacity:.3"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Voice AI Agents</div>
+      <h1>AI Voice Agents<br><span class="hl">For Your Calls</span></h1>
+      <p class="sub">A natural-sounding AI receptionist that answers calls, books appointments and qualifies leads around the clock.</p>
+      <div class="checks">
+        <div>Inbound &amp; outbound calls</div><div>Appointment booking</div><div>Human-like voices</div><div>CRM &amp; call logs</div>
+      </div>
+      <div class="badges">
+        <span class="badge">Vapi</span><span class="badge">Retell</span><span class="badge">Twilio</span><span class="badge">ElevenLabs</span><span class="badge">OpenAI</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card call">
+        <div class="who">INCOMING CALL · AI AGENT</div>
+        <div class="name">+1 (415) 555-0132</div>
+        <div class="time">● 01:24</div>
+        <div class="orb">🎙️</div>
+        <div class="wave">
+          <i style="height:10px"></i><i style="height:22px"></i><i style="height:34px"></i><i style="height:18px"></i><i style="height:40px"></i><i style="height:28px"></i><i style="height:46px"></i><i style="height:24px"></i><i style="height:36px"></i><i style="height:14px"></i><i style="height:30px"></i><i style="height:42px"></i><i style="height:20px"></i><i style="height:32px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:38px"></i><i style="height:16px"></i><i style="height:8px"></i>
+        </div>
+        <div class="tx">
+          <div class="b c"><small>CALLER</small>Hi, can I get a cleaning appointment this week?</div>
+          <div class="b a"><small>AI AGENT</small>Sure! I have Thursday at 3 PM. Shall I book it for you?</div>
+        </div>
+      </div>
+      <div class="chip" style="left:-10px;top:300px;background:#fff;color:#9a3412">📅 Booked to calendar</div>
+      <div class="chip" style="right:-10px;top:250px;background:linear-gradient(135deg,#fb923c,#e11d48)">🕒 24/7 · no missed calls</div>
+    </div>
+  </div>
+</body></html>

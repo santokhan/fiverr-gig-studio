@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  h1 { font-size: 60px; } .term { bottom: 40px !important; }
+  :root { --bg: radial-gradient(circle at 100% 0%, #10213f 0%, #050608 55%, #000 100%); --accent: #38bdf8; --hl: linear-gradient(90deg,#fff,#93c5fd 50%,#38bdf8); }
+  .browser { width: 560px; }
+  .site { padding: 24px; }
+  .nav { display: flex; align-items: center; gap: 18px; font-size: 13px; color: rgba(255,255,255,.55); }
+  .logo { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: #000; display: grid; place-items: center; font-weight: 900; font-size: 15px; }
+  .nav .cta { margin-left: auto; padding: 6px 12px; border-radius: 7px; background: #fff; color: #000; font-weight: 700; }
+  .hero { margin-top: 26px; }
+  .l1 { height: 20px; width: 78%; border-radius: 6px; background: linear-gradient(90deg,#fff,#93c5fd); }
+  .l2 { height: 20px; width: 56%; border-radius: 6px; background: rgba(255,255,255,.85); margin-top: 10px; }
+  .l3 { height: 10px; width: 70%; border-radius: 5px; background: rgba(255,255,255,.2); margin-top: 18px; }
+  .l4 { height: 10px; width: 48%; border-radius: 5px; background: rgba(255,255,255,.2); margin-top: 8px; }
+  .scores { margin-top: 26px; padding: 18px; border-radius: 14px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+  .scores h4 { font-size: 13px; letter-spacing: .12em; color: rgba(255,255,255,.55); font-weight: 600; margin-bottom: 14px; }
+  .ring-row { display: flex; justify-content: space-between; }
+  .ring { text-align: center; font-size: 13px; color: rgba(255,255,255,.7); }
+  .ring svg { display: block; margin: 0 auto 8px; }
+  .ring text { font: 800 22px "Segoe UI", sans-serif; fill: #4ade80; }
+  .term { position: absolute; left: -10px; bottom: 30px; width: 330px; padding: 16px 18px; font: 15px/1.7 Consolas, "Cascadia Code", monospace; background: #0b0b0f; }
+  .term .p { color: #38bdf8; } .term .ok { color: #4ade80; } .term .d { color: rgba(255,255,255,.5); }
+</style></head>
+<body>
+  <div class="glow" style="width:540px;height:540px;background:#1d4ed8;right:-140px;top:-220px;opacity:.5"></div>
+  <div class="glow" style="width:420px;height:420px;background:#0ea5e9;left:-180px;bottom:-220px;opacity:.3"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Next.js Development</div>
+      <h1>Fast, SEO-Friendly<br><span class="hl">Next.js Websites</span></h1>
+      <p class="sub">Business sites, landing pages and full-stack web apps that load fast and rank.</p>
+      <div class="checks">
+        <div>Core Web Vitals</div><div>SEO &amp; sitemap</div><div>Mobile-first</div><div>Figma to code</div>
+      </div>
+      <div class="badges">
+        <span class="badge">Next.js 15</span><span class="badge">React</span><span class="badge">TypeScript</span><span class="badge">Tailwind</span><span class="badge">Vercel</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card browser" style="margin-top:-150px">
+        <div class="bar"><i></i><i></i><i></i><span class="url">🔒 yourbusiness.com</span></div>
+        <div class="site">
+          <div class="nav"><span class="logo">N</span><span>Home</span><span>Services</span><span>Blog</span><span>Contact</span><span class="cta">Get started</span></div>
+          <div class="hero"><div class="l1"></div><div class="l2"></div><div class="l3"></div><div class="l4"></div></div>
+          <div class="scores">
+            <h4>LIGHTHOUSE</h4>
+            <div class="ring-row">
+              <div class="ring"><svg width="74" height="74"><circle cx="37" cy="37" r="31" stroke="rgba(74,222,128,.18)" stroke-width="6" fill="rgba(74,222,128,.08)"/><circle cx="37" cy="37" r="31" stroke="#4ade80" stroke-width="6" fill="none"/><text x="37" y="45" text-anchor="middle">100</text></svg>Performance</div>
+              <div class="ring"><svg width="74" height="74"><circle cx="37" cy="37" r="31" stroke="rgba(74,222,128,.18)" stroke-width="6" fill="rgba(74,222,128,.08)"/><circle cx="37" cy="37" r="31" stroke="#4ade80" stroke-width="6" fill="none"/><text x="37" y="45" text-anchor="middle">100</text></svg>Accessibility</div>
+              <div class="ring"><svg width="74" height="74"><circle cx="37" cy="37" r="31" stroke="rgba(74,222,128,.18)" stroke-width="6" fill="rgba(74,222,128,.08)"/><circle cx="37" cy="37" r="31" stroke="#4ade80" stroke-width="6" fill="none"/><text x="37" y="45" text-anchor="middle">100</text></svg>Best Practices</div>
+              <div class="ring"><svg width="74" height="74"><circle cx="37" cy="37" r="31" stroke="rgba(74,222,128,.18)" stroke-width="6" fill="rgba(74,222,128,.08)"/><circle cx="37" cy="37" r="31" stroke="#4ade80" stroke-width="6" fill="none"/><text x="37" y="45" text-anchor="middle">100</text></svg>SEO</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card term">
+        <div><span class="p">$</span> next build</div>
+        <div class="ok">✓ Compiled successfully</div>
+        <div class="d">○ Static &nbsp;● SSG &nbsp;λ Server</div>
+        <div><span class="p">$</span> vercel --prod <span class="ok">✓ Live</span></div>
+      </div>
+    </div>
+  </div>
+</body></html>

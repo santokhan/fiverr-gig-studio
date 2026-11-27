@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 0% 100%, #1b1846 0%, #09091a 55%, #05050c 100%); --accent: #818cf8; --hl: linear-gradient(90deg,#a5b4fc,#818cf8 40%,#22d3ee); }
+  h1 { font-size: 64px; }
+  .flow { width: 580px; padding: 22px; }
+  .flow h4 { font-size: 12px; letter-spacing: .12em; color: rgba(255,255,255,.5); font-weight: 600; margin-bottom: 16px; }
+  .row { display: flex; align-items: center; gap: 0; }
+  .node { padding: 14px 12px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); font-size: 14px; font-weight: 700; text-align: center; min-width: 108px; }
+  .node small { display: block; font-size: 11px; font-weight: 500; color: rgba(255,255,255,.55); margin-top: 3px; }
+  .node.api { border-color: #818cf8; background: rgba(129,140,248,.12); }
+  .arrow { flex: 1; height: 2px; background: linear-gradient(90deg,#818cf8,#22d3ee); position: relative; min-width: 22px; }
+  .arrow::after { content: ""; position: absolute; right: -2px; top: -4px; border-left: 8px solid #22d3ee; border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+  .fan { display: flex; flex-direction: column; gap: 10px; }
+  .fan .node { min-width: 130px; padding: 10px 12px; }
+  .llm { border-color: rgba(250,204,21,.5) !important; background: rgba(250,204,21,.08) !important; }
+  .vec { border-color: rgba(34,211,238,.5) !important; background: rgba(34,211,238,.08) !important; }
+  .db { border-color: rgba(74,222,128,.5) !important; background: rgba(74,222,128,.08) !important; }
+  .stats { margin-top: 20px; display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  .stat { padding: 12px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); }
+  .stat small { font-size: 11px; letter-spacing: .08em; color: rgba(255,255,255,.5); font-weight: 600; }
+  .stat b { display: block; font-size: 22px; margin-top: 4px; }
+  .stat em { font-style: normal; font-size: 12px; color: #4ade80; font-weight: 700; }
+  .feats { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .feats span { font-size: 12px; padding: 5px 10px; border-radius: 7px; background: rgba(129,140,248,.14); color: #c7d2fe; }
+</style></head>
+<body>
+  <div class="glow" style="width:520px;height:520px;background:#4f46e5;left:-180px;bottom:-200px;opacity:.45"></div>
+  <div class="glow" style="width:380px;height:380px;background:#0891b2;right:-100px;top:-160px;opacity:.35"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>AI Backend &amp; Integration</div>
+      <h1>LLM, RAG &amp;<br><span class="hl">AI Agent APIs</span></h1>
+      <p class="sub">Plug OpenAI, Claude or Gemini into your product with a secure, scalable backend.</p>
+      <div class="checks">
+        <div>RAG on your docs</div><div>AI agents &amp; tools</div><div>Rate limits &amp; caching</div><div>Cost tracking</div>
+      </div>
+      <div class="badges">
+        <span class="badge">FastAPI</span><span class="badge">NestJS</span><span class="badge">LangChain</span><span class="badge">Pinecone</span><span class="badge">Redis</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card flow">
+        <h4>AI REQUEST PIPELINE</h4>
+        <div class="row">
+          <div class="node">📱 Your App<small>web · mobile</small></div>
+          <div class="arrow"></div>
+          <div class="node api">⚙️ Your API<small>auth · limits</small></div>
+          <div class="arrow"></div>
+          <div class="fan">
+            <div class="node llm">🧠 LLM<small>OpenAI · Claude</small></div>
+            <div class="node vec">🔎 Vector DB<small>pgvector · Pinecone</small></div>
+            <div class="node db">🗄️ Database<small>Postgres · Redis</small></div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><small>P95 LATENCY</small><b>240ms</b><em>▼ 35%</em></div>
+          <div class="stat"><small>CACHE HITS</small><b>62%</b><em>▲ cost saved</em></div>
+          <div class="stat"><small>UPTIME</small><b>99.9%</b><em>● healthy</em></div>
+        </div>
+        <div class="feats"><span>Streaming</span><span>Function calling</span><span>Webhooks</span><span>Background jobs</span><span>Logging</span></div>
+      </div>
+      <div class="chip" style="right:0;top:70px;background:#fff;color:#3730a3">🔒 Keys never leave the server</div>
+    </div>
+  </div>
+</body></html>

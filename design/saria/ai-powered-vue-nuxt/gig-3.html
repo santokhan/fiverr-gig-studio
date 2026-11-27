@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  :root { --bg: radial-gradient(circle at 0% 100%, #1e1446 0%, #0a0a1a 55%, #05050c 100%); --accent: #00dc82; --hl: linear-gradient(90deg,#00dc82,#36e4da 45%,#a78bfa); }
+  .dash { width: 580px; display: flex; }
+  .side { width: 130px; padding: 18px 14px; border-right: 1px solid rgba(255,255,255,.08); font-size: 13px; color: rgba(255,255,255,.55); display: flex; flex-direction: column; gap: 12px; }
+  .side .brand { display: flex; align-items: center; gap: 8px; color: #fff; font-weight: 800; font-size: 15px; margin-bottom: 8px; }
+  .side .brand i { width: 22px; height: 22px; border-radius: 7px; background: linear-gradient(135deg,#00dc82,#a78bfa); display: block; }
+  .side .on { color: #fff; background: rgba(0,220,130,.14); border-radius: 7px; padding: 6px 8px; margin: 0 -8px; }
+  .main { flex: 1; padding: 20px; }
+  .kpis { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  .kpi { padding: 12px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); }
+  .kpi small { font-size: 11px; letter-spacing: .08em; color: rgba(255,255,255,.5); font-weight: 600; }
+  .kpi b { display: block; font-size: 22px; margin-top: 4px; }
+  .kpi em { font-style: normal; font-size: 12px; color: #00dc82; font-weight: 700; }
+  .chart { margin-top: 14px; padding: 14px; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+  .chart small { font-size: 11px; letter-spacing: .08em; color: rgba(255,255,255,.5); font-weight: 600; }
+  .gen { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: rgba(167,139,250,.1); border: 1px solid rgba(167,139,250,.4); font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.85); }
+  .gen small { display: block; font-size: 11px; letter-spacing: .08em; font-weight: 700; color: #c4b5fd; margin-bottom: 4px; }
+  .plans { margin-top: 14px; display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  .plan { padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.1); font-size: 12px; color: rgba(255,255,255,.6); }
+  .plan b { display: block; color: #fff; font-size: 16px; margin-top: 2px; }
+  .plan.pro { border-color: #00dc82; background: rgba(0,220,130,.1); }
+  .launch { position: absolute; top: 20px; right: -10px; font-size: 64px; transform: rotate(10deg); }
+</style></head>
+<body>
+  <div class="glow" style="width:520px;height:520px;background:#6d28d9;left:-180px;bottom:-200px;opacity:.45"></div>
+  <div class="glow" style="width:380px;height:380px;background:#059669;right:-100px;top:-160px;opacity:.35"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>AI SaaS MVP</div>
+      <h1>Launch Your<br><span class="hl">AI SaaS</span> on Nuxt</h1>
+      <p class="sub">From idea to paying users with sign-up, subscriptions, AI features and an admin panel.</p>
+      <div class="checks">
+        <div>Auth &amp; Google login</div><div>Stripe subscriptions</div><div>AI usage limits</div><div>Admin dashboard</div>
+      </div>
+      <div class="badges">
+        <span class="badge">Nuxt 3</span><span class="badge">Vue 3</span><span class="badge">Stripe</span><span class="badge">OpenAI</span><span class="badge">Supabase</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="launch">🚀</div>
+      <div class="card dash">
+        <div class="side">
+          <div class="brand"><i></i>YourSaaS</div>
+          <div class="on">Dashboard</div><div>AI Studio</div><div>Users</div><div>Billing</div><div>Settings</div>
+        </div>
+        <div class="main">
+          <div class="kpis">
+            <div class="kpi"><small>MRR</small><b>$12.4k</b><em>▲ 24%</em></div>
+            <div class="kpi"><small>USERS</small><b>1,842</b><em>▲ 312</em></div>
+            <div class="kpi"><small>AI CALLS</small><b>96k</b><em>▲ 41%</em></div>
+          </div>
+          <div class="chart">
+            <small>REVENUE</small>
+            <svg width="100%" height="100" viewBox="0 0 400 110" preserveAspectRatio="none">
+              <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00dc82" stop-opacity=".45"/><stop offset="1" stop-color="#00dc82" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 95 L40 88 L80 90 L120 74 L160 70 L200 56 L240 60 L280 40 L320 34 L360 20 L400 10 L400 110 L0 110Z" fill="url(#g)"/>
+              <path d="M0 95 L40 88 L80 90 L120 74 L160 70 L200 56 L240 60 L280 40 L320 34 L360 20 L400 10" fill="none" stroke="#00dc82" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="gen"><small>✨ AI GENERATED</small>Weekly report ready: churn is down 3%, and Pro upgrades doubled after the new onboarding flow.</div>
+          <div class="plans">
+            <div class="plan">Starter<b>$9</b></div>
+            <div class="plan pro">Pro<b>$29</b></div>
+            <div class="plan">Team<b>$79</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="chip" style="left:0;bottom:50px;background:#fff;color:#4c1d95">💳 Stripe ready</div>
+    </div>
+  </div>
+</body></html>

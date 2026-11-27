@@ -1,0 +1,31 @@
+/* Colors, reset and text styles shared by the whole page. */
+
+:root {
+  --bg: #f6f7fb;
+  --card: #fff;
+  --line: #e5e7eb;
+  --text: #0f172a;
+  --muted: #64748b;
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1 { font-size: 22px; margin: 0; }
+
+code {
+  font: 13px Consolas, monospace;
+  background: #eef0f4;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.muted { color: var(--muted); margin: 2px 0 0; }

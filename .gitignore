@@ -1,0 +1,6 @@
+# Dependencies
+node_modules/
+
+# Rendered gig images: build output. Rebuild them from the design/
+# sources (npm start -> Generate all). Only the designs go in git.
+/export/

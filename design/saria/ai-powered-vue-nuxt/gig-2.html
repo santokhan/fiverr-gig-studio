@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  h1 { font-size: 64px; }
+  :root { --bg: radial-gradient(circle at 100% 0%, #0b2b2a 0%, #020617 55%, #000 100%); --accent: #00dc82; --hl: linear-gradient(90deg,#fff,#00dc82 55%,#36e4da); }
+  .browser { width: 560px; }
+  .site { padding: 24px; }
+  .nav { display: flex; align-items: center; gap: 18px; font-size: 13px; color: rgba(255,255,255,.55); }
+  .nav .cta { margin-left: auto; padding: 6px 12px; border-radius: 7px; background: #00dc82; color: #020617; font-weight: 700; }
+  .hero { margin-top: 22px; }
+  .l1 { height: 20px; width: 72%; border-radius: 6px; background: linear-gradient(90deg,#fff,#00dc82); }
+  .l2 { height: 10px; width: 60%; border-radius: 5px; background: rgba(255,255,255,.2); margin-top: 14px; }
+  .search { margin-top: 20px; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; background: rgba(0,220,130,.08); border: 1px solid rgba(0,220,130,.45); font-size: 15px; }
+  .search .k { margin-left: auto; font-size: 12px; padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.1); color: rgba(255,255,255,.6); }
+  .ans { margin-top: 12px; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.09); font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.85); }
+  .ans .who { font-size: 12px; font-weight: 700; letter-spacing: .08em; color: #00dc82; margin-bottom: 6px; }
+  .res { margin-top: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .res div { padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.08); font-size: 12px; color: rgba(255,255,255,.6); }
+  .res b { display: block; color: #fff; font-size: 14px; margin-bottom: 2px; }
+  .term { position: absolute; left: -10px; bottom: 40px; width: 330px; padding: 16px 18px; font: 15px/1.7 Consolas, "Cascadia Code", monospace; background: #0b0b0f; }
+  .term .p { color: #00dc82; } .term .ok { color: #4ade80; } .term .d { color: rgba(255,255,255,.5); }
+</style></head>
+<body>
+  <div class="glow" style="width:540px;height:540px;background:#059669;right:-140px;top:-220px;opacity:.45"></div>
+  <div class="glow" style="width:420px;height:420px;background:#0d9488;left:-180px;bottom:-220px;opacity:.3"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Nuxt Development</div>
+      <h1>AI-Powered<br><span class="hl">Nuxt Web Apps</span></h1>
+      <p class="sub">Fast, SEO-friendly Nuxt sites with AI search, chat and content tools built in.</p>
+      <div class="checks">
+        <div>AI search &amp; chat</div><div>SSR &amp; SEO</div><div>Core Web Vitals</div><div>Figma to code</div>
+      </div>
+      <div class="badges">
+        <span class="badge">Nuxt 3</span><span class="badge">Vue 3</span><span class="badge">TypeScript</span><span class="badge">OpenAI</span><span class="badge">Claude</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card browser" style="margin-top:-140px">
+        <div class="bar"><i></i><i></i><i></i><span class="url">🔒 yourbusiness.com</span></div>
+        <div class="site">
+          <div class="nav">
+            <svg width="30" height="20" viewBox="0 0 30 20"><path d="M12 2 L22 18 H2 Z" fill="#00dc82"/><path d="M20 7 L28 18 H14 Z" fill="#36e4da"/></svg>
+            <span>Home</span><span>Products</span><span>Docs</span><span>Contact</span><span class="cta">Get started</span></div>
+          <div class="hero"><div class="l1"></div><div class="l2"></div></div>
+          <div class="search">✨ Which plan fits a team of 20?<span class="k">AI search</span></div>
+          <div class="ans">
+            <div class="who">AI ANSWER</div>
+            For 20 people, the <b>Business plan</b> is the best fit: it includes SSO, shared workspaces and priority support.
+          </div>
+          <div class="res">
+            <div><b>📄 Pricing</b>/pricing#business</div>
+            <div><b>📄 Team setup</b>/docs/teams</div>
+          </div>
+        </div>
+      </div>
+      <div class="card term">
+        <div><span class="p">$</span> nuxi build</div>
+        <div class="ok">✓ Server built in 4.2s</div>
+        <div class="d">SSR · /api/chat · /api/search</div>
+        <div><span class="p">$</span> deploy --prod <span class="ok">✓ Live</span></div>
+      </div>
+    </div>
+  </div>
+</body></html>
