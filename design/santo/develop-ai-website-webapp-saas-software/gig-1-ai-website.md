@@ -1,6 +1,6 @@
 # Gig 1 — AI Website Development
 
-Image: [export/santo/develop-ai-website-webapp-saas-software/gig-1.png](../../../export/santo/develop-ai-website-webapp-saas-software/gig-1.png)
+Image: [export/santo/develop-ai-website-webapp-saas-software-1.png](../../../export/santo/develop-ai-website-webapp-saas-software-1.png)
 
 ## Title (≤ 80 chars)
 I will develop a modern ai website with chatbot, seo and lead capture

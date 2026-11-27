@@ -8,7 +8,7 @@
 // Optional: "scale": 1 (default, 1280x769) or 2 (2560x1538, saved as gig-N@2x.png)
 //
 // Response: { scale, ms, results: [{ html, png, ok, ms, bytes?, error? }] }
-//   e.g. html "design/saria/ai-powered-vue-nuxt/gig-1.html" -> png "export/saria/ai-powered-vue-nuxt/gig-1.png"
+//   e.g. html "design/saria/ai-powered-vue-nuxt/gig-1.html" -> png "export/saria/ai-powered-vue-nuxt-1.png"
 import { Router } from 'express';
 import { SCALES } from '../config.mjs';
 import { listGigs } from '../services/gig-catalog.mjs';

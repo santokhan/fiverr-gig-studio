@@ -13,7 +13,7 @@ export const ROOT = path.resolve(serverDir, '..');
  */
 export const DESIGN_DIR = path.join(ROOT, 'design');
 
-/** Rendered images: export/<seller>/<gig>/gig-N.png. Build output, kept out of git. */
+/** Rendered images: export/<seller>/<gig>-N.png. Build output, kept out of git. */
 export const EXPORT_DIR = path.join(ROOT, 'export');
 
 /** Static files for the web UI. */

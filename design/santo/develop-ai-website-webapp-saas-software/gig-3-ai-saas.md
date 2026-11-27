@@ -1,6 +1,6 @@
 # Gig 3 — AI SaaS Development
 
-Image: [export/santo/develop-ai-website-webapp-saas-software/gig-3.png](../../../export/santo/develop-ai-website-webapp-saas-software/gig-3.png)
+Image: [export/santo/develop-ai-website-webapp-saas-software-3.png](../../../export/santo/develop-ai-website-webapp-saas-software-3.png)
 
 ## Title (≤ 80 chars)
 I will develop your ai saas platform with subscriptions and ai features

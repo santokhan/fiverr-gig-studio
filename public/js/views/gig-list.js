@@ -32,7 +32,7 @@ function renderGig(gig, scale) {
       <div class="gig-head">
         <div>
           <h3>${escapeHtml(gig.gig)}</h3>
-          <span class="path">${escapeHtml(gig.dir)} → ${escapeHtml(gig.exportDir)}</span>
+          <span class="path">${escapeHtml(gig.dir)} → ${escapeHtml(gig.exportPattern)}</span>
         </div>
         <button data-action="generate-gig">Generate folder (${gig.files.length})</button>
       </div>

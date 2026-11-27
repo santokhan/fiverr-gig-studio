@@ -1,7 +1,7 @@
 // GET /files/<project path>
 // Serves files so the UI can show previews:
 //   /files/design/<seller>/<gig>/gig-1.html   a design and the CSS/JS/images it loads
-//   /files/export/<seller>/<gig>/gig-1.png    a rendered image
+//   /files/export/<seller>/<gig>-1.png        a rendered image
 // Nothing else in the project is served.
 import { Router } from 'express';
 import { statOrNull } from '../lib/fs-helpers.mjs';

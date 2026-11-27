@@ -4,11 +4,11 @@ import path from 'node:path';
 import { readdir } from 'node:fs/promises';
 import { DESIGN_DIR } from '../config.mjs';
 import { statOrNull } from '../lib/fs-helpers.mjs';
-import { toProjectPath, exportDirFor, exportPathFor, HTML_EXTENSIONS } from '../lib/paths.mjs';
+import { toProjectPath, exportPathFor, HTML_EXTENSIONS } from '../lib/paths.mjs';
 
 /**
  * @typedef {object} PngInfo
- * @property {string} path    project path, e.g. "export/saria/ai-powered-vue-nuxt/gig-1.png"
+ * @property {string} path    project path, e.g. "export/saria/ai-powered-vue-nuxt-1.png"
  * @property {number} mtime   last generated (ms since epoch)
  * @property {number} bytes
  *
@@ -21,8 +21,8 @@ import { toProjectPath, exportDirFor, exportPathFor, HTML_EXTENSIONS } from '../
  * @typedef {object} Gig
  * @property {string} seller      "saria"
  * @property {string} gig         "ai-powered-vue-nuxt"
- * @property {string} dir         gig folder: "design/saria/ai-powered-vue-nuxt"
- * @property {string} exportDir   where its PNGs go: "export/saria/ai-powered-vue-nuxt"
+ * @property {string} dir             gig folder: "design/saria/ai-powered-vue-nuxt"
+ * @property {string} exportPattern   where its PNGs go: "export/saria/ai-powered-vue-nuxt-N.png"
  * @property {GigImage[]} files
  */
 
@@ -43,7 +43,7 @@ export async function listGigs() {
         seller,
         gig,
         dir: toProjectPath(gigDir),
-        exportDir: toProjectPath(exportDirFor(gigDir)),
+        exportPattern: toProjectPath(exportPathFor(path.join(gigDir, 'gig-N.html'))),
         files: await Promise.all(htmlNames.map((name) => describeImage(gigDir, name))),
       });
     }

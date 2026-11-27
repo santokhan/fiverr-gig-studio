@@ -23,7 +23,7 @@ const enqueue = createSerialQueue();
 
 /**
  * Render each design to its PNG in export/:
- * design/<seller>/<gig>/gig-1.html -> export/<seller>/<gig>/gig-1.png (gig-1@2x.png at scale 2).
+ * design/<seller>/<gig>/gig-1.html -> export/<seller>/<gig>-1.png (<gig>-1@2x.png at scale 2).
  * A file that fails doesn't stop the others.
  * @param {string[]} htmlPaths  absolute paths
  * @param {1|2} scale

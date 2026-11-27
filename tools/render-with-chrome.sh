@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Render gig images with headless Chrome. No server needed.
-#   design/<seller>/<gig>/gig-N.html  ->  export/<seller>/<gig>/gig-N.png  (1280x769)
+#   design/<seller>/<gig>/gig-N.html  ->  export/<seller>/<gig>-N.png  (1280x769)
 # The easiest way is still `npm start` and the web page.
 #
 # Usage (Git Bash), from the project root:
@@ -10,8 +10,8 @@
 #
 # Same thing as PowerShell commands (one file). Chrome doesn't create folders,
 # so the first line makes the export folder:
-#   New-Item -ItemType Directory -Force "J:\fiverr-gigs\export\saria\ai-agentic-voice-docs" | Out-Null
-#   & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --hide-scrollbars --window-size=1280,769 "--screenshot=J:\fiverr-gigs\export\saria\ai-agentic-voice-docs\gig-1.png" "file:///J:/fiverr-gigs/design/saria/ai-agentic-voice-docs/gig-1.html" 2>$null | Out-Null
+#   New-Item -ItemType Directory -Force "J:\fiverr-gigs\export\saria" | Out-Null
+#   & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --hide-scrollbars --window-size=1280,769 "--screenshot=J:\fiverr-gigs\export\saria\ai-agentic-voice-docs-1.png" "file:///J:/fiverr-gigs/design/saria/ai-agentic-voice-docs/gig-1.html" 2>$null | Out-Null
 #
 # In-browser alternative (HTML -> SVG -> Canvas -> PNG): open tools/html-to-image/index.html.
 
@@ -63,12 +63,15 @@ is_design() {
   [ "$(dirname "$(dirname "$(dirname "$1")")")" = "$DESIGN" ]
 }
 
-# Print where a design's PNG goes:
-#   <root>/design/<seller>/<gig>/gig-1.html -> <root>/export/<seller>/<gig>/gig-1.png
+# Print where a design's PNG goes (one folder per seller, named after the gig folder):
+#   <root>/design/<seller>/<gig>/gig-1.html -> <root>/export/<seller>/<gig>-1.png
 png_path_for() {
-  local html="$1" gig_dir
+  local html="$1" gig_dir gig seller name
   gig_dir="$(dirname "$html")"
-  echo "$EXPORT/${gig_dir#"$DESIGN/"}/$(basename "${html%.*}").png"
+  gig="$(basename "$gig_dir")"
+  seller="$(basename "$(dirname "$gig_dir")")"
+  name="$(basename "${html%.*}")"   # gig-1
+  echo "$EXPORT/$seller/$gig-${name#gig-}.png"
 }
 
 # Screenshot one design (absolute path) to its PNG in export/.
@@ -77,7 +80,7 @@ render_file() {
   local png win_png url
   png="$(png_path_for "$html")"
   mkdir -p "$(dirname "$png")"         # Chrome won't create the folder itself
-  win_png="$(cygpath -w "$png")"       # J:\...\export\<seller>\<gig>\gig-1.png
+  win_png="$(cygpath -w "$png")"       # J:\...\export\<seller>\<gig>-1.png
   url="file:///$(cygpath -m "$html")"  # file:///J:/.../design/<seller>/<gig>/gig-1.html
 
   "$browser" --headless=new --disable-gpu --hide-scrollbars \

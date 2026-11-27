@@ -3,7 +3,7 @@
  *
  * Three ways to use it:
  *   A. "Choose project folder" (Chrome/Edge): renders every design/<seller>/<gig>/*.html
- *      and saves it as export/<seller>/<gig>/gig-N.png, creating the folders it needs.
+ *      and saves it as export/<seller>/<gig>-N.png, creating the seller folder if needed.
  *   B. "Choose files" (any browser): select the .html files and base.css; the PNGs download.
  *   C. URL mode: index.html?file=../../design/saria/<gig>/gig-1.html shows the PNG full-page.
  *      Needs a local server or Chrome's --allow-file-access-from-files flag.
@@ -54,9 +54,10 @@ async function renderProject() {
 
       const folder = `${seller.name}/${gig.name}/`;   // "saria/ai-agentic-voice-docs/"
       await renderAll(files, async (pngName, blob) => {
-        const exportDir = await openFolder(project, ['export', seller.name, gig.name]);
-        await writeFile(exportDir, pngName, blob);
-        return `saved export/${folder}${pngName}`;
+        const exportName = `${gig.name}-${pngName.replace(/^gig-/i, '')}`;   // "ai-agentic-voice-docs-1.png"
+        const exportDir = await openFolder(project, ['export', seller.name]);
+        await writeFile(exportDir, exportName, blob);
+        return `saved export/${seller.name}/${exportName}`;
       }, folder);
       rendered += 1;
     }

@@ -17,19 +17,18 @@ export function toProjectPath(absolutePath) {
   return path.relative(ROOT, absolutePath).split(path.sep).join('/');
 }
 
-/** Gig folder in design/ -> its folder in export/: design/saria/<gig> -> export/saria/<gig>. */
-export function exportDirFor(gigDir) {
-  return path.join(EXPORT_DIR, path.relative(DESIGN_DIR, gigDir));
-}
-
 /**
- * Where the PNG for a design goes:
- *   design/saria/<gig>/gig-1.html -> export/saria/<gig>/gig-1.png     (scale 1)
- *                                 -> export/saria/<gig>/gig-1@2x.png  (scale 2)
+ * Where the PNG for a design goes: one folder per seller, and the file is named
+ * after the gig folder plus the design's number.
+ *   design/saria/ai-powered-vue-nuxt/gig-1.html -> export/saria/ai-powered-vue-nuxt-1.png     (scale 1)
+ *                                               -> export/saria/ai-powered-vue-nuxt-1@2x.png  (scale 2)
  */
 export function exportPathFor(htmlPath, scale = 1) {
-  const pngName = path.basename(htmlPath).replace(HTML_EXTENSIONS, scale === 2 ? '@2x.png' : '.png');
-  return path.join(exportDirFor(path.dirname(htmlPath)), pngName);
+  const gigDir = path.dirname(htmlPath);
+  const seller = path.basename(path.dirname(gigDir));
+  const number = path.basename(htmlPath).replace(HTML_EXTENSIONS, '').replace(/^gig-/i, '');   // "gig-1" -> "1"
+  const suffix = scale === 2 ? '@2x.png' : '.png';
+  return path.join(EXPORT_DIR, seller, `${path.basename(gigDir)}-${number}${suffix}`);
 }
 
 /**

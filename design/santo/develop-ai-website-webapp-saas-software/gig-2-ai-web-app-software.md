@@ -1,6 +1,6 @@
 # Gig 2 — AI Web App & Custom AI Software
 
-Image: [export/santo/develop-ai-website-webapp-saas-software/gig-2.png](../../../export/santo/develop-ai-website-webapp-saas-software/gig-2.png)
+Image: [export/santo/develop-ai-website-webapp-saas-software-2.png](../../../export/santo/develop-ai-website-webapp-saas-software-2.png)
 
 ## Title (≤ 80 chars)
 I will build a custom ai web app or ai software to automate your business
